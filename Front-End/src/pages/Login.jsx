@@ -9,6 +9,7 @@ import {
   ArrowLeft
 } from 'react-bootstrap-icons';
 import { Link, useNavigate } from 'react-router-dom';
+import { authAPI } from '../services/api';
 
 function Login() {
   const [formData, setFormData] = useState({
@@ -63,13 +64,16 @@ function Login() {
     setShowAlert(false);
 
     try {
-      await new Promise(resolve => setTimeout(resolve, 1000));
-      console.log('Login realizado:', formData.email);
-      navigate('/');
+      const response = await authAPI.login({
+        email: formData.email,
+        password: formData.password
+      });
+      
+      setAuthToken(response.token);
+      navigate('/dashboard');
     } catch (error) {
+      setAlertMessage(error.message);
       setShowAlert(true);
-    } finally {
-      setIsLoading(false);
     }
   };
 
