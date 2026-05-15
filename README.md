@@ -9,16 +9,16 @@ O DocFlow é uma aplicação SaaS moderna para gestão de documentos, contratos 
 
 ![DocFlow Preview](https://via.placeholder.com/800x400/667eea/ffffff?text=DocFlow+SaaS+Platform)
 
-## ✨ Funcionalidades
+## Funcionalidades
 
-- **📝 Gestão de Documentos** - Crie, edite e organize seus contratos
-- **🖋️ Assinatura Digital** - Envie para assinatura com validade jurídica
-- **📁 Modelos Prontos** - Use templates profissionais personalizáveis
-- **🔐 Autenticação Segura** - Login com email ou Google OAuth
-- **📊 Dashboard Intuitivo** - Visualize status e prazos dos documentos
-- **🎨 Interface Moderna** - Design responsivo com React Bootstrap
+- ** Gestão de Documentos** - Crie, edite e organize seus contratos
+- ** Assinatura Digital** - Envie para assinatura com validade jurídica
+- ** Modelos Prontos** - Use templates profissionais personalizáveis
+- ** Autenticação Segura** - Login com email ou Google OAuth
+- ** Dashboard Intuitivo** - Visualize status e prazos dos documentos
+- ** Interface Moderna** - Design responsivo com React Bootstrap
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **Frontend:** React 18 + Vite
 - **Estilização:** React Bootstrap + Bootstrap Icons
@@ -27,7 +27,7 @@ O DocFlow é uma aplicação SaaS moderna para gestão de documentos, contratos 
 - **Build Tool:** Vite
 - **Deploy:** Vercel/Netlify
 
-## 📦 Instalação e Execução
+## Instalação e Execução
 
 ### Pré-requisitos
 - Node.js 16+ 
@@ -63,7 +63,7 @@ Acesse a aplicação
 
 text
 http://localhost:5173
-🏗️ Estrutura do Projeto
+Estrutura do Projeto
 text
 src/
 ├── components/          # Componentes reutilizáveis
@@ -78,7 +78,7 @@ src/
 │   └── supabase.js     # Cliente do Supabase
 ├── App.jsx             # Componente principal
 └── main.jsx            # Ponto de entrada
-🎨 Personalização
+ Personalização
 Cores do Tema
 Edite src/App.css para personalizar as cores:
 
@@ -98,13 +98,13 @@ const newTemplate = {
   category: 'nova-categoria',
   // ... outros campos
 }
-📋 Scripts Disponíveis
+ Scripts Disponíveis
 bash
 npm run dev          # Executa em modo desenvolvimento
 npm run build        # Gera build de produção
 npm run preview      # Preview do build de produção
 npm run lint         # Executa ESLint
-🌐 Deploy
+ Deploy
 Deploy na Vercel (Recomendado)
 Instale a CLI da Vercel
 
@@ -123,7 +123,7 @@ Defina o build command: npm run build
 
 Publish directory: dist
 
-🤝 Contribuição
+ Contribuição
 Contribuições são sempre bem-vindas! Siga os passos:
 
 Fork o projeto
@@ -136,7 +136,7 @@ Push para a branch (git push origin feature/AmazingFeature)
 
 Abra um Pull Request
 
-📝 Roadmap
+ Roadmap
 Integração com APIs de assinatura digital
 
 Editor de documentos WYSIWYG
@@ -149,29 +149,29 @@ Integração com Google Drive/Dropbox
 
 Modo offline
 
-🐛 Problemas Conhecidos
+ Problemas Conhecidos
 Otimização de performance para grandes documentos
 
 Melhorias na acessibilidade
 
 Suporte a mais provedores de autenticação
 
-📊 Estatísticas
-⚡ 95+ Lighthouse Performance Score
+ Estatísticas
+ 95+ Lighthouse Performance Score
 
-📱 100% Responsivo
+ 100% Responsivo
 
-🚀 0.5s Loading Time (OTIMIZADO)
+ 0.5s Loading Time (OTIMIZADO)
 
-👥 Autores
+ Autores
 Seu Nome - @seu-usuario
 
 Contribuidores - Lista de contribuidores
 
-📄 Licença
+ Licença
 Este projeto está sob a licença MIT. Veja o arquivo LICENSE para detalhes.
 
-🆘 Suporte
+ Suporte
 Se você tiver alguma dúvida ou problema:
 
 Verifique a documentação
@@ -180,7 +180,7 @@ Abra uma issue
 
 Entre em contato: seu-email@exemplo.com
 
-🙌 Agradecimentos
+ Agradecimentos
 React Bootstrap
 
 Supabase
@@ -189,7 +189,7 @@ Vite
 
 Bootstrap Icons
 
-⭐ Não esqueça de dar uma estrela no repositório se este projeto te ajudou!
+ Não esqueça de dar uma estrela no repositório se este projeto te ajudou!
 
 text
 
@@ -224,7 +224,7 @@ env
 VITE_SUPABASE_URL=sua_url_do_supabase_aqui
 VITE_SUPABASE_ANON_KEY=sua_chave_anonima_aqui
 
-🚀 Para Subir no GitHub:
+Para Subir no GitHub:
 bash
 # Inicialize o git
 git init
@@ -233,7 +233,7 @@ git init
 git add .
 
 # Commit inicial
-git commit -m "🎉 Initial commit: DocFlow SaaS Platform"
+git commit -m " Initial commit: DocFlow SaaS Platform"
 
 # Adicione o repositório remoto
 git remote add origin https://github.com/afsilva3021/docflow.git
